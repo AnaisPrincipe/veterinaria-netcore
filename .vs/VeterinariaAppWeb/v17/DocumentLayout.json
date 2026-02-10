@@ -1,12 +1,88 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Proyecto\\VeterinariaAppWeb\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|d:\\proyecto\\veterinariaappweb\\veterinariaappweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|solutionrelative:veterinariaappweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|d:\\proyecto\\veterinariaappweb\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|solutionrelative:models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|d:\\proyecto\\veterinariaappweb\\controllers\\productoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|solutionrelative:controllers\\productoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|d:\\proyecto\\veterinariaappweb\\views\\productoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBF2827B-02F2-4786-8BE4-19DDC97C13F1}|VeterinariaAppWeb.csproj|solutionrelative:views\\productoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VeterinariaAppWeb",
+              "DocumentMoniker": "D:\\Proyecto\\VeterinariaAppWeb\\VeterinariaAppWeb.csproj",
+              "RelativeDocumentMoniker": "VeterinariaAppWeb.csproj",
+              "ToolTip": "D:\\Proyecto\\VeterinariaAppWeb\\VeterinariaAppWeb.csproj",
+              "RelativeToolTip": "VeterinariaAppWeb.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T02:51:48.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductoaController.cs",
+              "DocumentMoniker": "D:\\Proyecto\\VeterinariaAppWeb\\Controllers\\ProductoaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductoaController.cs",
+              "ToolTip": "D:\\Proyecto\\VeterinariaAppWeb\\Controllers\\ProductoaController.cs",
+              "RelativeToolTip": "Controllers\\ProductoaController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T02:36:33.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "D:\\Proyecto\\VeterinariaAppWeb\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Models\\Producto.cs",
+              "ToolTip": "D:\\Proyecto\\VeterinariaAppWeb\\Models\\Producto.cs",
+              "RelativeToolTip": "Models\\Producto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T02:40:03.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Proyecto\\VeterinariaAppWeb\\Views\\Productoa\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Productoa\\Index.cshtml",
+              "ToolTip": "D:\\Proyecto\\VeterinariaAppWeb\\Views\\Productoa\\Index.cshtml",
+              "RelativeToolTip": "Views\\Productoa\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T02:49:18.322Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
